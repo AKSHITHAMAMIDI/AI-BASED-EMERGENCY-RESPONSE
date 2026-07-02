@@ -1,0 +1,8 @@
+Flask==3.0.3
+Werkzeug==3.0.3
+SpeechRecognition==3.10.4
+gTTS==2.5.1
+deep-translator==1.11.4
+Pillow==10.4.0
+numpy==1.26.4
+requests==2.32.3
